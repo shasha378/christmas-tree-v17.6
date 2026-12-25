@@ -7,7 +7,7 @@
 部署到 GitHub Pages 后访问：
 
 ```
-https://<你的用户名>.github.io/christmas-tree-v17.6/
+https://shasha378.github.io/christmas-tree-v17.6/
 ```
 
 > 摄像头手势功能要求 `https://` 或 `localhost` 安全上下文，直接双击 HTML 用 `file://` 打开时摄像头可能被浏览器禁用。
